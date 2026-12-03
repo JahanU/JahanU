@@ -18,7 +18,7 @@ Passionate Software Engineer with 6+ years of experience across various platform
 
 ### 🛠 Stack
 
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/JavaScript-f5f0e8?style=for-the-badge&logo=javascript&logoColor=c96442" alt="JavaScript"/>
   <img src="https://img.shields.io/badge/TypeScript-f5f0e8?style=for-the-badge&logo=typescript&logoColor=c96442" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/React-f5f0e8?style=for-the-badge&logo=react&logoColor=c96442" alt="React"/>
