@@ -24,8 +24,6 @@ Passionate Software Engineer with 6+ years of experience across various platform
   <img src="https://img.shields.io/badge/React-f5f0e8?style=for-the-badge&logo=react&logoColor=c96442" alt="React"/>
   <img src="https://img.shields.io/badge/React_Native-f5f0e8?style=for-the-badge&logo=react&logoColor=c96442" alt="React Native"/>
   <img src="https://img.shields.io/badge/Node.js-f5f0e8?style=for-the-badge&logo=nodedotjs&logoColor=c96442" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Next.js-f5f0e8?style=for-the-badge&logo=nextdotjs&logoColor=1a1410" alt="Next.js"/>
-  <!-- <img src="https://img.shields.io/badge/Swift-f5f0e8?style=for-the-badge&logo=swift&logoColor=c96442" alt="Swift"/> -->
 </p>
 
 ---
